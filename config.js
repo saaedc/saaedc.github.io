@@ -189,9 +189,9 @@ const SITE = {
         "dates": "Previously earned",
         "logo": "",
         "bullets": [
-          "AWS Certified Solutions Architect – Associate (expired)",
-          "Microsoft Certified: Azure Administrator Associate (expired)",
-          "Google IT Support Professional Certificate (previously earned)"
+          "AWS Certified Solutions Architect – Associate",
+          "Microsoft Certified: Azure Administrator Associate",
+          "Google IT Support Professional Certificate"
         ]
       }
     ]
