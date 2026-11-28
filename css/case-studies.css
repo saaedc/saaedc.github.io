@@ -1,0 +1,23 @@
+#projects .case-study {display:block!important;grid-template-columns:none!important;overflow:hidden;background:#193B53!important;border:1px solid #426782;border-radius:12px;margin-bottom:24px;}
+#projects .case-header {padding:26px 30px;background:#244B65;}
+#projects .case-category,#projects .case-label {color:#F8E7AC;font:600 13px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.06em;}
+#projects .case-header h3 {font-size:26px;color:#EDF4F8;margin:8px 0 22px;}
+#projects .case-flow {display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+#projects .case-node {flex:1 1 100px;text-align:center;padding:14px 10px;border:1px solid #759AB4;background:#102A3D;color:#EDF4F8;border-radius:6px;font:600 15px/1.4 ui-monospace,Consolas,monospace;}
+#projects .case-arrow {color:#F8E7AC;font-size:20px;}
+#projects .case-note {font-size:13px!important;color:#BBD1DF;margin:12px 0 0!important;}
+#projects .case-body {padding:26px 30px;}
+#projects .case-context {font-size:14px!important;color:#BBD1DF;margin-bottom:12px;}
+#projects .case-summary {font-size:18px!important;line-height:1.6;}
+#projects .case-label {margin:24px 0 12px;font-size:15px;}
+#projects .case-features {list-style:none;padding:0;margin:0 0 22px;display:grid;gap:14px;}
+#projects .case-features li {border-left:3px solid #91BFD6;padding-left:14px;font-size:16px;line-height:1.55;}
+#projects .case-features strong,#projects .case-features span {display:block;}
+#projects .case-features strong {color:#EDF4F8;}
+#projects .case-tags {display:flex;flex-wrap:wrap;gap:8px;margin:20px 0;}
+#projects .case-tag {background:#76574B;color:#EDF4F8;padding:6px 10px;border-radius:5px;font:600 13px/1.4 ui-monospace,Consolas,monospace;}
+#projects .case-details {border-top:1px solid #426782;padding-top:16px;}
+#projects .case-details summary {cursor:pointer;color:#F8E7AC;font-size:16px;font-weight:600;}
+#projects .case-details ol {padding-left:24px;line-height:1.7;font-size:16px;}
+#projects .case-link {display:inline-block;margin-top:12px;color:#F8E7AC;}
+@media(max-width:600px){#projects .case-header,#projects .case-body{padding:20px;}#projects .case-flow{flex-direction:column;align-items:stretch;}#projects .case-node{flex:auto;}#projects .case-arrow{text-align:center;transform:rotate(90deg);}#projects .case-header h3{font-size:23px;}}

@@ -1,0 +1,33 @@
+/* Portfolio layout refinements */
+#skills .portfolio-skills-grid {display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:20px !important;}
+#skills .portfolio-skills-grid > * {padding:24px;min-width:0;}
+#skills .portfolio-skills-grid > * :is(h3,h4) {margin-bottom:14px;}
+#projects .portfolio-highlights {margin:12px 0 18px;padding-inline-start:19px;font-size:.9rem;line-height:1.55;}
+#projects .portfolio-highlights li {padding-inline-start:3px;margin:6px 0;}
+@media(max-width:850px){#skills .portfolio-skills-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}}
+@media(max-width:520px){#skills .portfolio-skills-grid{grid-template-columns:1fr !important;}}
+
+/* Larger project typography and tighter content spacing. */
+#projects :is(h3,h4) {font-size:26px;line-height:1.25;margin-bottom:10px;}
+#projects :is(article,.project-card,.card) p {font-size:17px;line-height:1.55;margin:0 0 10px;}
+#projects .portfolio-highlights {font-size:16px;line-height:1.55;margin:8px 0 12px;}
+#projects .portfolio-highlights li {margin:5px 0;}
+#projects :is(.tag,.chip,.pill,.badge,.project-tag) {font-size:13px;}
+#projects a[href$=".svg"] {font-size:15px;}
+@media(max-width:520px){#projects :is(h3,h4){font-size:23px;}}
+/* Repeatable staggered element reveals. No layout movement. */
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-reveal {transition: opacity .45s ease, translate .45s ease; transition-delay:var(--reveal-delay,0ms);}
+  .portfolio-reveal:not(.portfolio-visible) {opacity:0; translate:0 10px; transition:none;}
+  .portfolio-reveal:focus-within {opacity:1;translate:none;transition-delay:0ms;}
+}
+/* Full-screen landing section */
+#content > .hero,
+#hero {
+    min-height: calc(100vh - 60px);
+    min-height: calc(100svh - 60px);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

@@ -1,0 +1,51 @@
+/* Golden yellow / steel blue / warm brown — portfolio theme */
+html:root {
+ --portfolio-yellow:#F8E7AC; --portfolio-blue:#326C96; --portfolio-brown:#96745E;
+ --portfolio-ice:#E2EDF4; --portfolio-muted:#D2E3EE; --portfolio-card:#EDF4F8;
+ --portfolio-navy:#193B53; --portfolio-midnight:#102A3D;
+}
+html:root, html:root[data-palette] {
+ --bg:#E2EDF4; --surface:#EDF4F8; --surface-2:#D2E3EE; --card:#EDF4F8;
+ --text:#193B53; --muted:#435D70; --text-muted:#435D70; --border:#AEC6D6;
+ --accent:#326C96; --accent-2:#20577F; --accent-soft:#D2E3EE; --accent-rgb:50,108,150;
+ --primary:#326C96; --fg:#193B53;
+}
+html:root[data-theme="dark"] {
+ --bg:#102A3D; --surface:#193B53; --surface-2:#244B65; --card:#193B53;
+ --text:#EDF4F8; --muted:#BBD2E1; --text-muted:#BBD2E1; --border:#426782;
+ --accent:#91BFD6; --accent-2:#F5D76E; --accent-soft:#244B65; --accent-rgb:145,191,214;
+ --primary:#91BFD6; --fg:#EDF4F8;
+}
+body {background:var(--bg);color:var(--text);overflow-x:clip;}
+#content {overflow-x:clip;}
+#content > .hero, #hero, #content > section[id] {position:relative;isolation:isolate;}
+#content > .hero::before, #hero::before, #content > section[id]::before {
+ content:"";position:absolute;z-index:-1;inset-block:0;left:50%;width:100vw;transform:translateX(-50%);background:var(--section-bg,var(--bg));pointer-events:none;
+}
+#content > .hero, #hero {
+ --section-bg:#F8E7AC; --bg:#F8E7AC; --surface:#E2EDF4; --surface-2:#D2E3EE; --card:#E2EDF4; --text:#193B53; --muted:#503D32; --text-muted:#503D32; --accent:#20577F; --accent-2:#326C96; --accent-soft:#D2E3EE; --border:#B49A59;
+ min-height:calc(100svh - var(--portfolio-nav-height,60px));box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;color:var(--text);background:transparent;
+}
+#content > .hero::before,#hero::before {background-color:#F8E7AC;background-image:linear-gradient(#193B5309 1px,transparent 1px),linear-gradient(90deg,#193B5309 1px,transparent 1px);background-size:32px 32px;}
+#about,#education {--section-bg:#E2EDF4;}
+#experience,#contact {--section-bg:#D2E3EE;}
+#skills,#projects {--section-bg:#193B53;--bg:#193B53;--surface:#244B65;--surface-2:#244B65;--card:#244B65;--text:#EDF4F8;--muted:#C6DCE9;--text-muted:#C6DCE9;--border:#52758C;--accent:#F5D76E;--accent-2:#91BFD6;--accent-soft:#244B65;color:var(--text);}
+#projects {--section-bg:#102A3D;--bg:#102A3D;--surface:#193B53;--card:#193B53;}
+#skills::before,#projects::before {background-image:linear-gradient(#91BFD609 1px,transparent 1px),linear-gradient(90deg,#91BFD609 1px,transparent 1px);background-size:32px 32px;}
+html[data-theme="dark"] :is(#about,#education){--section-bg:#193B53;}
+html[data-theme="dark"] :is(#experience,#contact){--section-bg:#102A3D;}
+#content :is(h1,h2,h3,h4,h5){color:var(--text);}
+#content :is(.card,.skill-card,.skill-group,.project-card,.experience-card,.education-card,.timeline-card,.glance-card,.hero-glance),#skills .portfolio-skills-grid > * {background:var(--surface);border-color:var(--border);color:var(--text);border-radius:10px;}
+#content :is(.tag,.chip,.pill,.skill-tag,.skill-chip,.project-tag){background:#D2E3EE;color:#193B53;border-color:#AEC6D6;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;}
+#projects :is(.tag,.chip,.project-tag){background:#76574B;color:#EDF4F8;border-color:#96745E;}
+#content :is(.section-num,.section-number,.section-index){font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--accent);}
+#content :is(.btn-primary,.button-primary,.primary-btn){background:#326C96;color:#fff;border-color:#326C96;}
+#content :is(.btn-secondary,.btn-outline){border-color:#96745E;}
+#skills :is(p,li),#projects :is(p,li){color:#C6DCE9;}
+#projects a[href$=".svg"]{color:#F5D76E;border-color:#52758C;background:#193B53;}
+#navbar {background:#E2EDF4;color:#193B53;border-color:#AEC6D6;transition:background-color .25s,color .25s;}
+#navbar.portfolio-at-top{background:#F8E7AC;}
+html[data-theme="dark"] #navbar:not(.portfolio-at-top){background:#102A3D;color:#EDF4F8;}
+#navbar.portfolio-at-top {--text:#193B53;--muted:#503D32;--accent:#20577F;--surface:#FFF0B8;--border:#B49A59;}
+#site-footer {background:#102A3D;color:#D2E3EE;--text:#EDF4F8;--muted:#BBD2E1;--accent:#91BFD6;}
+@media(prefers-reduced-motion:reduce){#navbar{transition:none;}}

@@ -33,21 +33,21 @@
        These also get refreshed from config.js when the page loads, so for
        normal use you can edit config.js. Keep these matching for the best
        previews on social media (those scanners don't run JavaScript). -->
-  <title>Alex Doe — Personal Portfolio</title>
-  <meta name="description" content="Welcome to my personal portfolio — my projects, my story, and how to get in touch." />
-  <link rel="canonical" href="https://your-username.github.io/your-repo/" />
+  <title>Saaed Chaudhry — Professional Portfolio</title>
+  <meta name="description" content="Cloud & DevOps engineering, infrastructure and network automation." />
+  <link rel="canonical" href="https://saaedc.github.io/" />
 
   <!-- ===== Sharing: Open Graph (Facebook, LinkedIn, etc.) ================ -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Alex Doe — Personal Portfolio" />
-  <meta property="og:description" content="Welcome to my personal portfolio — my projects, my story, and how to get in touch." />
-  <meta property="og:url" content="https://your-username.github.io/your-repo/" />
+  <meta property="og:title" content="Saaed Chaudhry — Professional Portfolio" />
+  <meta property="og:description" content="Cloud & DevOps engineering, infrastructure and network automation." />
+  <meta property="og:url" content="https://saaedc.github.io/" />
   <meta property="og:image" content="assets/img/og-image.svg" />
 
   <!-- ===== Sharing: Twitter / X card ===================================== -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Alex Doe — Personal Portfolio" />
-  <meta name="twitter:description" content="Welcome to my personal portfolio — my projects, my story, and how to get in touch." />
+  <meta name="twitter:title" content="Saaed Chaudhry — Professional Portfolio" />
+  <meta name="twitter:description" content="Cloud & DevOps engineering, infrastructure and network automation." />
   <meta name="twitter:image" content="assets/img/og-image.svg" />
 
   <!-- ===== Icons & theme colour ========================================= -->
@@ -61,11 +61,10 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Alex Doe",
-    "url": "https://your-username.github.io/your-repo/",
+    "name": "Saaed Chaudhry",
+    "url": "https://saaedc.github.io/",
     "sameAs": [
-      "https://github.com/your-username",
-      "https://linkedin.com/in/your-name"
+      "https://github.com/saaedc"
     ]
   }
   </script>
@@ -91,6 +90,10 @@
   </script>
 
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/portfolio-layout.css" />
+  <link rel="stylesheet" href="css/portfolio-theme.css" />
+  <link rel="stylesheet" href="css/case-studies.css">
+  <link rel="stylesheet" href="css/portfolio-ux.css">
 </head>
 
 <body>
@@ -118,5 +121,30 @@
   <!-- 1) your content, then 2) the code that renders it. Keep this order. -->
   <script src="config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/portfolio-layout.js"></script>
+  <script src="js/portfolio-theme.js"></script>
+  <script src="js/case-studies.js"></script>
+  <script>
+function disableGitHubProfile() {
+    document.querySelectorAll(
+        'a[href="https://github.com/saaedc"],' +
+        'a[href="https://github.com/saaedc/"]'
+    ).forEach(link => {
+        link.removeAttribute('href');
+        link.setAttribute('aria-disabled', 'true');
+        link.setAttribute('aria-label', 'GitHub projects coming soon');
+        link.title = 'GitHub projects coming soon';
+        link.style.opacity = '0.5';
+        link.style.cursor = 'not-allowed';
+    });
+}
+
+disableGitHubProfile();
+
+new MutationObserver(disableGitHubProfile).observe(
+    document.body,
+    { childList: true, subtree: true }
+);
+</script>
 </body>
 </html>

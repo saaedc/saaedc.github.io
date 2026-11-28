@@ -1,0 +1,213 @@
+/* Readability layer; loaded after existing theme and case studies. */
+
+/* Navigation */
+#navbar a {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Landing page name and continuous highlight */
+#content > .hero h1,
+#hero h1 {
+    line-height: 1.15;
+    letter-spacing: -.035em;
+    width: fit-content;
+    max-width: 100%;
+    text-decoration: none !important;
+    background: linear-gradient(
+        to bottom,
+        transparent 62%,
+        rgba(50, 108, 150, 0.35) 62%,
+        rgba(50, 108, 150, 0.35) 92%,
+        transparent 92%
+    ) !important;
+}
+
+/* Remove individual word highlights */
+#content > .hero h1 span,
+#hero h1 span {
+    background: none !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
+}
+
+#content > .hero h1 span::after,
+#hero h1 span::after {
+    display: none !important;
+}
+
+/* Landing page: At a glance card */
+#hero :is(.glance-card, .hero-glance),
+.hero :is(.glance-card, .hero-glance) {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#hero :is(.glance-card, .hero-glance) :is(small, span),
+.hero :is(.glance-card, .hero-glance) :is(small, span) {
+    font-size: 15px;
+}
+
+/* Landing page badges */
+#content :is(.hero, #hero) :is(.tag, .chip, .pill, .badge) {
+    font-family: inherit;
+    font-size: 14px;
+}
+
+/* General section readability */
+#content :is(#about, #experience, #education, #contact) :is(p, li) {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Skills section layout */
+#skills .portfolio-skills-grid {
+    align-items: stretch;
+    gap: 18px !important;
+}
+
+#skills .portfolio-skills-grid > * {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 22px !important;
+}
+
+/* Skills category headings */
+#skills .portfolio-skills-grid > * :is(h3, h4) {
+    font-family: inherit;
+    font-size: 17px;
+    line-height: 1.4;
+    text-transform: none;
+    letter-spacing: 0;
+    margin-bottom: 16px;
+}
+
+/* Skills typography */
+#skills :is(.tag, .chip, .pill, .skill-tag, .skill-chip),
+#skills .portfolio-skills-grid li {
+    font-family: inherit !important;
+    font-size: 15px !important;
+    line-height: 1.45;
+    letter-spacing: 0;
+}
+
+/* Skills tag styling */
+#skills :is(.tag, .chip, .pill, .skill-tag, .skill-chip) {
+    border-radius: 7px;
+    padding: 7px 11px;
+    white-space: normal;
+}
+
+/* Dark section accents */
+#skills,
+#projects {
+    --accent: #F8E7AC;
+}
+
+#skills :is(.section-num, .section-number, .section-index, .section-kicker),
+#projects :is(.section-num, .section-number, .section-index, .section-kicker) {
+    color: #F8E7AC !important;
+}
+
+/* Project titles */
+#projects .case-header h3 {
+    font-size: clamp(25px, 3vw, 32px);
+    line-height: 1.25;
+}
+
+/* Project categories and labels */
+#projects .case-category,
+#projects .case-label {
+    font-family: inherit;
+    font-size: 16px;
+    letter-spacing: .025em;
+}
+
+/* Project architecture diagrams */
+#projects .case-node {
+    font-family: inherit;
+    font-size: 17px;
+    line-height: 1.4;
+    min-width: 0;
+    padding: 16px 10px;
+}
+
+#projects .case-arrow {
+    font-size: 24px;
+}
+
+/* Project supporting information */
+#projects .case-note,
+#projects .case-context {
+    font-size: 15px !important;
+    line-height: 1.55;
+}
+
+/* Project descriptions */
+#projects .case-summary {
+    font-size: 19px !important;
+    line-height: 1.65;
+}
+
+/* Key contributions */
+#projects .case-features li {
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+#projects .case-features strong {
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+/* Project technology tags */
+#projects .case-tag {
+    font-family: inherit;
+    font-size: 15px;
+    padding: 7px 12px;
+}
+
+/* Expandable technical workflow */
+#projects .case-details summary {
+    font-size: 17px;
+    line-height: 1.5;
+    padding: 12px 16px;
+    background: #244B65;
+    border: 1px solid #759AB4;
+    border-radius: 8px;
+}
+
+#projects .case-details summary:hover {
+    background: #326C96;
+}
+
+#projects .case-details summary:focus-visible {
+    outline: 3px solid #F8E7AC;
+    outline-offset: 3px;
+}
+
+#projects .case-details ol {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+#projects .case-link {
+    font-size: 16px;
+}
+
+/* Responsive project diagrams */
+@media (max-width: 760px) {
+    #projects .case-flow {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #projects .case-node {
+        flex: auto;
+    }
+
+    #projects .case-arrow {
+        text-align: center;
+        transform: rotate(90deg);
+    }
+}
