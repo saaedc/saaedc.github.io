@@ -37,7 +37,7 @@ const SITE = {
     "typewriter": false,
     "primaryCta": {
       "label": "View my work",
-      "href": "#projects"
+      "href": "#coursework"
     },
     "secondaryCta": {
       "label": "About me",
@@ -70,9 +70,9 @@ const SITE = {
       },
       {
         "icon": "folder",
-        "label": "Projects",
-        "value": "See my work",
-        "href": "#projects"
+        "label": "Coursework",
+        "value": "Academic work",
+        "href": "#coursework"
       }
     ]
   },
@@ -83,8 +83,8 @@ const SITE = {
       "show": true
     },
     {
-      "id": "experience",
-      "nav": "Experience",
+      "id": "skills",
+      "nav": "Skills",
       "show": true
     },
     {
@@ -93,8 +93,18 @@ const SITE = {
       "show": true
     },
     {
-      "id": "skills",
-      "nav": "Skills",
+      "id": "coursework",
+      "nav": "Coursework",
+      "show": true
+    },
+    {
+      "id": "certifications",
+      "nav": "Certifications",
+      "show": true
+    },
+    {
+      "id": "experience",
+      "nav": "Experience",
       "show": true
     },
     {
@@ -134,38 +144,30 @@ const SITE = {
     ]
   },
   "experience": {
-    "intro": "Three years of professional experience at Dimensions Technologies (Dec 2022 – Dec 2025), across two client engagements.",
+    "intro": "Three years of professional experience at Dimensions Technologies (Dec 2022 – Dec 2025), across two client engagements.",
     "items": [
       {
         "title": "DevOps / Cloud Engineer — Cloud & Network Engineering",
         "org": "Dimensions Technologies | Financial institution",
-        "dates": "Dec 2022 – Dec 2025 (overall employment)",
+        "dates": "Dec 2022 – May 2024",
         "logo": "",
         "bullets": [
-          "Designed and built Azure test infrastructure for PCI and non-PCI environments to validate network and security configurations.",
-          "Developed reusable Terraform modules for Palo Alto virtual firewall deployments, including VM provisioning, licensing, Panorama registration and retrieval of existing secrets.",
-          "Designed and implemented Azure hub-and-spoke architectures using AVNM and vWAN for secure connectivity and centralized governance.",
-          "Used Git to submit infrastructure changes through existing CI/CD workflows for validation, deployment and module publishing.",
-          "Authored operational runbooks and technical documentation for incident handling and knowledge transfer."
+          "Focused on Azure infrastructure, cloud networking, security and infrastructure automation using Terraform."
         ]
       },
       {
         "title": "DevOps / Cloud Engineer — Network Automation",
         "org": "Dimensions Technologies | Global hotel enterprise",
-        "dates": "Same employment period",
+        "dates": "May 2024 – Dec 2025",
         "logo": "",
         "bullets": [
-          "Developed idempotent Ansible automation for multi-vendor network port management, comparing current and desired states before applying changes.",
-          "Implemented vendor-specific module selection, leveraging existing modules where supported and developing custom modules for Ruckus and Huawei.",
-          "Developed Python automation and API integrations, including Ansible-side Nautobot updates and ServiceNow change request closure.",
-          "Automated Arista EOS upgrades through CloudVision Portal with pre-checks, compliance validation, rollback procedures and post-upgrade verification.",
-          "Maintained Docker-based automation environments and authored technical documentation, runbooks and onboarding materials."
+          "Focused on enterprise network automation, multi-vendor device configuration and platform integrations using Ansible and Python."
         ]
       }
     ]
   },
   "education": {
-    "intro": "Academic background and previously earned credentials",
+    "intro": "Academic background",
     "items": [
       {
         "title": "Postgraduate Certificate, Cloud Computing Technologies",
@@ -182,17 +184,6 @@ const SITE = {
         "dates": "Sept 2016 – Dec 2022",
         "logo": "",
         "bullets": []
-      },
-      {
-        "title": "Professional certifications",
-        "org": "AWS, Microsoft and Google",
-        "dates": "Previously earned",
-        "logo": "",
-        "bullets": [
-          "AWS Certified Solutions Architect – Associate",
-          "Microsoft Certified: Azure Administrator Associate",
-          "Google IT Support Professional Certificate"
-        ]
       }
     ]
   },
@@ -312,7 +303,7 @@ const SITE = {
   "contact": {
     "intro": "Get in touch",
     "heading": "Let’s connect",
-    "text": "For professional opportunities or questions about my work, please reach out by email or GitHub.",
+    "text": "For professional opportunities or questions about my work, please reach out by email.",
     "email": "saaedchaudhry@georgebrown.ca",
     "emailButtonLabel": "Send me an email",
     "form": false,
@@ -337,6 +328,14 @@ const SITE = {
       "label": "Email",
       "url": "mailto:saaedchaudhry@georgebrown.ca"
     }
-  ]
+  ],
+  "coursework": {
+    "intro": "Academic projects and practical labs",
+    "html": "<div class=\"academic-grid\"><article class=\"academic-card\"><h3>Windows Server Management</h3><p>Work sample to be added.</p></article><article class=\"academic-card\"><h3>Microsoft 365 Administration</h3><p>Work sample to be added.</p></article></div>"
+  },
+  "certifications": {
+    "intro": "Professional credentials earned in cloud computing and IT infrastructure.",
+    "html": "<div class=\"academic-grid credential-grid\"><article class=\"academic-card credential-card\"><p class=\"credential-issuer\">Amazon Web Services</p><h3>AWS Certified Solutions Architect – Associate</h3><p>Issued: Jun 15, 2023</p><p>Expired: Jun 15, 2026</p><a class=\"credential-link\" href=\"assets/certificates/aws-solutions-architect.pdf\" target=\"_blank\" rel=\"noopener\">View certificate ↗</a></article><article class=\"academic-card credential-card\"><p class=\"credential-issuer\">Microsoft</p><h3>Microsoft Certified: Azure Administrator Associate</h3><p>Issued: Oct 17, 2023</p><p>Expired: Oct 17, 2024</p><a class=\"credential-link\" href=\"assets/certificates/azure-administrator.pdf\" target=\"_blank\" rel=\"noopener\">View certificate ↗</a></article><article class=\"academic-card credential-card\"><p class=\"credential-issuer\">Amazon Web Services</p><h3>AWS Certified Cloud Practitioner</h3><p>Issued: Mar 2, 2023</p><p>Expired: Mar 2, 2026</p><a class=\"credential-link\" href=\"assets/certificates/aws-cloud-practitioner.pdf\" target=\"_blank\" rel=\"noopener\">View certificate ↗</a></article><article class=\"academic-card credential-card\"><p class=\"credential-issuer\">Google · Coursera</p><h3>Google IT Support Certificate</h3><p>Issued: Feb 15, 2022</p><p>Completed · No expiry stated</p><a class=\"credential-link\" href=\"assets/certificates/google-it-support.pdf\" target=\"_blank\" rel=\"noopener\">View certificate ↗</a></article></div>"
+  }
 };
 window.SITE = SITE;

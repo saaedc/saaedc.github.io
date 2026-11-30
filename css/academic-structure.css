@@ -1,0 +1,19 @@
+/* Academic section structure */
+#coursework {--section-bg:#244B65;--bg:#244B65;--surface:#193B53;--text:#EDF4F8;--muted:#D2E3EE;--text-muted:#D2E3EE;--border:#759AB4;--accent:#F8E7AC;color:var(--text);}
+#certifications {--section-bg:#D2E3EE;}
+#experience {--section-bg:#E2EDF4;}
+html[data-theme="dark"] #certifications {--section-bg:#102A3D;}
+html[data-theme="dark"] #experience {--section-bg:#193B53;}
+.academic-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;}
+.academic-card {background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px;color:var(--text);}
+.academic-card h3 {font-size:20px;line-height:1.4;margin:0 0 12px;}
+.academic-card p {font-size:17px;line-height:1.6;margin:0;color:var(--muted);}
+#coursework :is(.section-num,.section-number,.section-index,.section-kicker){color:#F8E7AC!important;}
+
+#certifications .credential-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+#certifications .credential-card {display:flex;flex-direction:column;gap:10px;}
+#certifications .credential-issuer {font-weight:700;font-size:15px;}
+#certifications .credential-link {align-self:flex-start;margin-top:auto;padding:10px 16px;background:#20577F;color:#fff;border-radius:8px;font-weight:600;text-decoration:none;}
+#certifications .credential-link:hover {background:#193B53;}
+#certifications .credential-link:focus-visible {outline:3px solid #326C96;outline-offset:3px;}
+@media(max-width:650px){#certifications .credential-grid{grid-template-columns:1fr;}}
