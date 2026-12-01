@@ -17,3 +17,30 @@ html[data-theme="dark"] #experience {--section-bg:#193B53;}
 #certifications .credential-link:hover {background:#193B53;}
 #certifications .credential-link:focus-visible {outline:3px solid #326C96;outline-offset:3px;}
 @media(max-width:650px){#certifications .credential-grid{grid-template-columns:1fr;}}
+
+#coursework .coursework-grid{grid-template-columns:minmax(0,1fr)}
+#coursework .coursework-card{display:flex;flex-direction:column;gap:16px}
+#coursework .cw-header,#coursework .cw-evidence{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#coursework .cw-header h3{margin:4px 0 0} #coursework .cw-kicker{color:#F8E7AC;font-size:14px;font-weight:700}
+#coursework .cw-icon{display:grid;place-items:center;background:#102A3D;color:#F8E7AC;border-radius:9px;padding:12px;flex-shrink:0}
+#coursework .cw-rule{border-top:1px solid #52758C} #coursework h4{color:#F8E7AC;font-size:16px;margin:0}
+#coursework .cw-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#coursework .cw-highlight{display:flex;flex-direction:column;gap:6px;padding:15px;background:#244B65;border:1px solid #52758C;border-radius:9px;color:#EDF4F8}
+#coursework .cw-highlight svg{color:#F8E7AC} #coursework .cw-highlight span{font-size:14px;color:#D2E3EE}
+#coursework .cw-tags{display:flex;flex-wrap:wrap;gap:8px} #coursework .cw-tags span{background:#76574B;color:#fff;padding:5px 10px;border-radius:6px;font-size:13px}
+#coursework .cw-evidence{background:#102A3D;border:1px solid #52758C;padding:15px;border-radius:10px} #coursework .cw-evidence div{flex:1;min-width:160px} #coursework .cw-evidence p{font-size:14px} #coursework .cw-evidence a{background:#326C96;color:white;padding:10px 15px;border-radius:7px;text-decoration:none;font-weight:700} #coursework .cw-evidence a:focus-visible{outline:3px solid #F8E7AC;outline-offset:3px}
+@media(max-width:540px){#coursework .cw-highlights{grid-template-columns:1fr} #coursework .cw-evidence a{width:100%;text-align:center}}
+
+.coursework-grid {grid-template-columns:minmax(0,1fr)!important;}
+.coursework-card {min-width:0;}
+
+#coursework .cw-highlights {grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+@media(max-width:540px){#coursework .cw-highlights{grid-template-columns:1fr!important;}}
+
+/* Coursework typography hierarchy */
+#coursework .cw-header .cw-kicker {font-size:15px!important;font-weight:700!important;line-height:1.45;}
+#coursework .cw-header h3 {font-size:26px!important;font-weight:800!important;line-height:1.25;}
+#coursework .coursework-card h4 {font-size:21px!important;font-weight:800!important;line-height:1.3;margin:6px 0 2px!important;}
+#coursework .cw-highlight strong {font-size:18px!important;font-weight:750!important;line-height:1.35;}
+#coursework .cw-evidence strong {display:block;font-size:19px!important;font-weight:800!important;line-height:1.35;margin-bottom:4px;}
+@media(max-width:540px){#coursework .cw-header h3{font-size:23px!important;}}
