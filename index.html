@@ -125,27 +125,6 @@
   <script src="js/portfolio-layout.js"></script>
   <script src="js/portfolio-theme.js"></script>
   <script src="js/case-studies.js"></script>
-  <script>
-function disableGitHubProfile() {
-    document.querySelectorAll(
-        'a[href="https://github.com/saaedc"],' +
-        'a[href="https://github.com/saaedc/"]'
-    ).forEach(link => {
-        link.removeAttribute('href');
-        link.setAttribute('aria-disabled', 'true');
-        link.setAttribute('aria-label', 'GitHub projects coming soon');
-        link.title = 'GitHub projects coming soon';
-        link.style.opacity = '0.5';
-        link.style.cursor = 'not-allowed';
-    });
-}
-
-disableGitHubProfile();
-
-new MutationObserver(disableGitHubProfile).observe(
-    document.body,
-    { childList: true, subtree: true }
-);
-</script>
+  
 </body>
 </html>
